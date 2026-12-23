@@ -1,0 +1,9 @@
+work/
+db/
+incremental_db/
+output_files/
+*.qws
+*.bak
+transcript
+vsim.wlf
+*.wlf
